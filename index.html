@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0F14">
+  <meta name="description" content="Chief's 15-week HYROX Men's Open training plan, race strategy, timer, pacer, and race-day checklist.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="HYROX">
+  <meta name="format-detection" content="telephone=no">
+  <title>Chief's HYROX</title>
+  <link rel="manifest" href="%BASE_URL%manifest.webmanifest">
+  <link rel="apple-touch-icon" href="%BASE_URL%icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="%BASE_URL%icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="%BASE_URL%icons/icon-192.png">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar" id="topbar">
+      <div class="topbar-row">
+        <div>
+          <p class="eyebrow">Men's Open · Apr 3, 2027</p>
+          <h1>Chief's HYROX</h1>
+        </div>
+        <button type="button" class="icon-btn" id="settings-btn" aria-label="Settings and backup">More</button>
+      </div>
+      <div class="status-row">
+        <div class="stat">
+          <span class="stat-label">Race day</span>
+          <strong id="countdown">—</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Training week</span>
+          <strong id="week-badge">Week 1</strong>
+        </div>
+        <div class="stat grow">
+          <span class="stat-label">Sessions done</span>
+          <strong id="progress-label">0%</strong>
+          <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+        </div>
+      </div>
+    </header>
+
+    <div id="install-banner" class="install-banner hidden" role="region" aria-label="Install on your phone">
+      <div>
+        <strong>Install on your phone</strong>
+        <p>Add Chief's HYROX to your home screen for gym and race-day use.</p>
+      </div>
+      <div class="install-actions">
+        <button type="button" class="btn btn-amber" id="install-open">How</button>
+        <button type="button" class="btn btn-ghost" id="install-dismiss">Dismiss</button>
+      </div>
+    </div>
+
+    <main id="main">
+      <section id="tab-plan" class="tab-panel" data-tab="plan"></section>
+      <section id="tab-timer" class="tab-panel hidden" data-tab="timer"></section>
+      <section id="tab-strategy" class="tab-panel hidden" data-tab="strategy"></section>
+      <section id="tab-pacer" class="tab-panel hidden" data-tab="pacer"></section>
+      <section id="tab-gear" class="tab-panel hidden" data-tab="gear"></section>
+    </main>
+
+    <nav class="tabbar" aria-label="Primary">
+      <button type="button" class="tab active" data-tab="plan"><span>Plan</span></button>
+      <button type="button" class="tab" data-tab="timer"><span>Timer</span></button>
+      <button type="button" class="tab" data-tab="strategy"><span>Strategy</span></button>
+      <button type="button" class="tab" data-tab="pacer"><span>Pacer</span></button>
+      <button type="button" class="tab" data-tab="gear"><span>Gear</span></button>
+    </nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <div id="flash" class="flash hidden" aria-hidden="true"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

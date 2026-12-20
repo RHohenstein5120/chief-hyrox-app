@@ -1,0 +1,33 @@
+{
+  "name": "Chief's HYROX",
+  "short_name": "HYROX",
+  "description": "Randy's 15-week HYROX Men's Open plan, race strategy, timer, pacer, and race-day checklist. December 21, 2026 through April 3, 2027.",
+  "id": "/chief-hyrox-app/",
+  "start_url": "/chief-hyrox-app/",
+  "scope": "/chief-hyrox-app/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B0F14",
+  "theme_color": "#0B0F14",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/chief-hyrox-app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/chief-hyrox-app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/chief-hyrox-app/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
